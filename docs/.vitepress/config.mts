@@ -22,7 +22,8 @@ export default defineConfig({
         {
           text: '博客文章',
           items: [
-            { text: 'HealthBench：从框架理解到实验探索', link: '/posts/healthbench' }
+            { text: 'HealthBench：从框架理解到实验探索', link: '/posts/healthbench' },
+            { text: 'HealthBench 的 Theme 与 Axis：从个案评分到结构化诊断', link: '/posts/healthbench-theme-axis' }
           ]
         }
       ],
