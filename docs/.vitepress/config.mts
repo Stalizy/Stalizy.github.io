@@ -23,8 +23,7 @@ export default defineConfig({
           text: '博客文章',
           items: [
             { text: 'HealthBench：从框架理解到实验探索', link: '/posts/healthbench' },
-            { text: 'HealthBench 的 Theme 与 Axis：从个案评分到结构化诊断', link: '/posts/healthbench-theme-axis' },
-            { text: '两篇 Rubric 综述：分类体系与协同进化', link: '/posts/rubric-surveys' }
+            { text: 'HealthBench 的 Theme 与 Axis：从个案评分到结构化诊断', link: '/posts/healthbench-theme-axis' }
           ]
         }
       ],
@@ -32,7 +31,8 @@ export default defineConfig({
         {
           text: '论文阅读',
           items: [
-            { text: 'RENAP 多学科干预对老年衰弱心血管病患者的影响', link: '/papers/renap-frail-cvd' }
+            { text: 'RENAP 多学科干预对老年衰弱心血管病患者的影响', link: '/papers/renap-frail-cvd' },
+            { text: '两篇 Rubric 综述：分类体系与协同进化', link: '/papers/rubric-surveys' }
           ]
         }
       ]
