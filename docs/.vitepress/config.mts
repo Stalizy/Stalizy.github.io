@@ -23,7 +23,8 @@ export default defineConfig({
           text: '博客文章',
           items: [
             { text: 'HealthBench：从框架理解到实验探索', link: '/posts/healthbench' },
-            { text: 'HealthBench 的 Theme 与 Axis：从个案评分到结构化诊断', link: '/posts/healthbench-theme-axis' }
+            { text: 'HealthBench 的 Theme 与 Axis：从个案评分到结构化诊断', link: '/posts/healthbench-theme-axis' },
+            { text: '两篇 Rubric 综述：分类体系与协同进化', link: '/posts/rubric-surveys' }
           ]
         }
       ],
